@@ -1,0 +1,7 @@
+ignoredBuiltDependencies:
+  - bufferutil
+  - core-js
+  - keccak
+  - klinecharts
+  - sharp
+  - utf-8-validate
